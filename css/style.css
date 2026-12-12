@@ -72,6 +72,23 @@ nav {
     font-size: 14px;
 }
 
+/* Extend desktop hit targets without moving text, the hover line or the CTA. */
+@media (min-width: 1025px) {
+    .nav-links a::before {
+        content: "";
+        position: absolute;
+        inset-inline: -8px;
+        top: 50%;
+        height: 100%;
+        min-height: 44px;
+        transform: translateY(-50%);
+    }
+
+    .nav-links .language-selector a::before {
+        inset-inline: -6px;
+    }
+}
+
 .nav-links a::after {
     content: "";
     position: absolute;

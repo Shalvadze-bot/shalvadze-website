@@ -204,6 +204,7 @@
   mask-image: linear-gradient(90deg, transparent 40%, #000 65%);
 }
 @media (min-width: 1025px) {
+  .warm-home-page .services-section { padding-top: 48px; }
   .warm-home-page:not(.hero-past) .nav-links > a:not(.nav-cta),
   .warm-home-page:not(.hero-past) .language-selector a { color: #fbf8f2; }
   .warm-home-page:not(.hero-past) .nav-links > a::after { background: #fbf8f2; }
